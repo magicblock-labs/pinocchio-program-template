@@ -1,0 +1,38 @@
+[package]
+name = "program"
+version = "0.0.0"
+description = "Ephemeral SPL Token program"
+authors = { workspace = true}
+repository = { workspace = true}
+license = { workspace = true}
+edition = { workspace = true}
+readme = "./README.md"
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+logging = []
+
+[dependencies]
+pinocchio = { workspace = true }
+pinocchio-log = { workspace = true }
+pinocchio-system = { workspace = true }
+pinocchio-token = { workspace = true }
+program-api = { path = "../program-api" }
+
+[dev-dependencies]
+solana-program-pack = { workspace = true }
+solana-instruction = { workspace = true }
+solana-keypair = { workspace = true }
+solana-program = { workspace = true }
+solana-program-test = { workspace = true }
+solana-pubkey = { workspace = true }
+solana-signer = { workspace = true }
+solana-transaction = { workspace = true }
+solana-system-interface = { workspace = true }
+solana-account = { workspace = true }
+spl-token-interface = { workspace = true }
+
+[lints]
+workspace = true
